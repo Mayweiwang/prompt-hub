@@ -33,3 +33,8 @@ _template.md        # 新 prompt 的模板
    - 能问出来的话，在“为什么有效”里记一笔它解决了什么问题——这是将来改它时最有用的信息。
 3. 用 `_template.md` 建 `prompts/<id>.md`，更新 INDEX.md，然后 commit（一条 prompt 一个 commit，message 写 `add: <id>` / `update: <id>`）。
 4. 改已有 prompt 时，在文件末尾“演化记录”加一行：日期 + 改了什么 + 为什么。
+
+## 全局入口
+
+`~/.claude/skills/prompt-hub/SKILL.md` 让其他项目也能取用和入库。它只负责把你带到这个仓库，规则都以本文件为准。
+如果仓库路径或文件结构变了，记得同步改那个 skill。
